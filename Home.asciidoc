@@ -1,5 +1,7 @@
 Welcome to the WA3P-JPlayer wiki!
 
+Table Of Contents:
 
+    * https://github.com/DEV0002/WA3P-JPlayer/wiki/Version-Log[Version Log]
 
 More Documentation to come about the format itself
