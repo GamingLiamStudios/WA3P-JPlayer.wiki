@@ -40,3 +40,5 @@ Planned Updates:
 
 ¹Not Tested
 ²With Random Fuck-Ups
+
+https://github.com/DEV0002/WA3P-JPlayer/wiki[Home]
