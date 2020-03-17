@@ -20,7 +20,11 @@ V0.2.1
 
     * Able To Play Properly most of the time²
 
+V0.2.2
+
     * Source replaced with decompiled jar after accident, weird optimizations
+
+    * Automatically directs to path of file
 
 Planned Updates:
 
