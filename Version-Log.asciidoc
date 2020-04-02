@@ -24,6 +24,10 @@ V0.2.2
 
     * Automatically directs to path of file
 
+V0.2.3
+
+    * Disabled AAC & MP3 Selection Until Supported
+
 Planned Updates:
 
     * MP3 Support
