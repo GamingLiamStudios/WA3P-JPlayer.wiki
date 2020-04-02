@@ -2,6 +2,8 @@ Welcome to the WA3P-JPlayer wiki!
 
 WA3P-JPlayer is not the final name
 
+Link to C# Edition: https://github.com/GamingLiamStudios/WA3P-CSPlayer[WA3P-CSPlayer]
+
 Table Of Contents:
 
     * https://github.com/DEV0002/WA3P-JPlayer/wiki/Version-Log[Version Log]
